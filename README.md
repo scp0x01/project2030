@@ -2,7 +2,7 @@
 
 Personal portfolio of a BSc (Hons) Computing student at Bath Spa University, working towards roles in AI and machine learning, software engineering, cloud and data.
 
-**Live site:** https://the-sc-projects.github.io/web-portfolio/
+**Live site:** thescprojects.github.io/project2030/
 ## Folder structure
 
 ```
