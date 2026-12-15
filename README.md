@@ -29,3 +29,9 @@ web-portfolio/
 ## Built with
 
 HTML5, CSS3 and vanilla JavaScript. Hosted on GitHub Pages.
+
+## Copyright
+
+Copyright © 2026 Serat Choudhury. All rights reserved.
+
+See [COPYRIGHT.md](COPYRIGHT.md) for details. No open-source licence is granted for the author's copyright-protected material.
