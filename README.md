@@ -2,11 +2,11 @@
 
 Personal portfolio of a BSc (Hons) Computing student at Bath Spa University, working towards roles in AI and machine learning, software engineering, cloud and data.
 
-**Live site:** [https://thescprojects.github.io/project2030/](https://thescprojects.github.io/project2030/)
+**Live site:** [https://scp0x01.github.io/project2030/](https://scp0x01.github.io/project2030/)
 ## Folder structure
 
 ```
-web-portfolio/
+project2030/
 ├── index.html        Page content and structure
 ├── css/
 │   └── style.css     Styling: colours, fonts, layout and neon effects
